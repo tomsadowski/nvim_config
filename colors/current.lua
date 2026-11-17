@@ -11,7 +11,7 @@ p.white.g    = "#bcbcc8"
 
 p.red.g      = "#cc6c68"
 p.yellow.g   = "#c0a798"
-p.green.g    = "#88b872"
+p.green.g    = "#88a872"
 p.cyan.g     = "#70aaaa"
 
 p.dmagenta.g = "#402c40"
