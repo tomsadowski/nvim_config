@@ -1,4 +1,4 @@
--- land
+-- moss
 
 require "treesitter"
 local c = require "color"
@@ -11,8 +11,8 @@ p.white.g    = "#bcbcc8"
 
 p.red.g      = "#cc6c68"
 p.yellow.g   = "#c0a798"
-p.green.g    = "#98a870"
-p.cyan.g     = "#70a898"
+p.green.g    = "#88ac80"
+p.cyan.g     = "#ba94c0"
 
 p.dmagenta.g = "#402c40"
 p.dyellow.g  = "#4a403c"
