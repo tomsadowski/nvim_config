@@ -9,10 +9,10 @@ p.dblue.g    = "#2a2c32"
 p.dgrey.g    = "#727680"
 p.white.g    = "#bcbcc8"
 
-p.red.g      = "#cc6c68"
-p.yellow.g   = "#c0a798"
-p.green.g    = "#8aaa80"
-p.cyan.g     = "#b68cb0"
+p.red.g      = "#dc6c68"
+p.yellow.g   = "#c0a480"
+p.green.g    = "#8aac70"
+p.magenta.g  = "#b680b0"
 
 p.dmagenta.g = "#402c40"
 p.dyellow.g  = "#4a403c"
@@ -50,7 +50,7 @@ c.apply {
   btype      = p.green, 
   constant   = p.yellow, 
 
-  literal    = p.cyan, 
-  str        = p.cyan, 
-  matchparen = p.cyan, 
+  literal    = p.magenta, 
+  str        = p.magenta, 
+  matchparen = p.magenta, 
 }
