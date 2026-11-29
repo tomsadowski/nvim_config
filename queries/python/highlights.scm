@@ -87,7 +87,7 @@
 
 (identifier) @variable
 (attribute
-  (attribute) @trunk (#set! priority 100)
+  (attribute) @trunk (#set! priority 101)
 )
 
 (attribute
