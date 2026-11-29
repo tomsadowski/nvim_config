@@ -1,4 +1,4 @@
--- moss
+-- land
 
 require "treesitter"
 local c = require "color"
@@ -6,13 +6,13 @@ local p = vim.deepcopy(c.palette)
 
 p.black.g    = "#202022"
 p.dblue.g    = "#2a2c32"
-p.dgrey.g    = "#727688"
+p.dgrey.g    = "#727680"
 p.white.g    = "#bcbcc8"
 
 p.red.g      = "#cc6c68"
 p.yellow.g   = "#c0a798"
-p.green.g    = "#88ac80"
-p.cyan.g     = "#ba94c0"
+p.green.g    = "#8aaa80"
+p.cyan.g     = "#b68cb0"
 
 p.dmagenta.g = "#402c40"
 p.dyellow.g  = "#4a403c"

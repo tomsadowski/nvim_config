@@ -5,7 +5,5 @@
 
 ## Colorschemes
 
-### land
-![land](pics/land.png)
-![land2](pics/land2.png)
-![land3](pics/land3.png)
+### moss
+![moss](pics/moss.png)
