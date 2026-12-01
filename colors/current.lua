@@ -10,8 +10,9 @@ p.dgrey.g    = "#727680"
 p.white.g    = "#bcbcc8"
 
 p.red.g      = "#ec7070"
-p.yellow.g   = "#d0ac80"
-p.green.g    = "#90c870"
+p.yellow.g   = "#c8ac80"
+p.green.g    = "#98c078"
+p.blue.g     = "#8888d0"
 p.magenta.g  = "#cc88b8"
 
 p.dmagenta.g = "#402c40"
@@ -33,7 +34,7 @@ c.apply {
   normal     = p.white, 
   curlineno  = p.white, 
 
-  comment    = p.dgrey, 
+  comment    = p.blue, 
 
   path       = p.white, 
   trunk      = p.white,
