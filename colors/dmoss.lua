@@ -5,7 +5,7 @@ local c = require "color"
 local p = vim.deepcopy(c.palette)
 
 p.black.g    = "#202022"
-p.dblue.g    = "#2a2c32"
+p.dblue.g    = "#2a2c30"
 p.dgrey.g    = "#727680"
 p.white.g    = "#bcbcc8"
 
