@@ -1,4 +1,4 @@
--- dmoss
+-- pool
 
 require "treesitter"
 local c = require "color"
@@ -9,11 +9,11 @@ p.dblue.g    = "#2a2c30"
 p.dgrey.g    = "#727680"
 p.white.g    = "#bcbcc8"
 
-p.red.g      = "#ec7070"
-p.yellow.g   = "#c8ac80"
-p.green.g    = "#98c078"
+p.red.g      = "#e0605c"
+p.yellow.g   = "#acb06c"
+p.green.g    = "#70a0ac"
 p.blue.g     = "#8c8ce0"
-p.magenta.g  = "#cc88b8"
+p.magenta.g  = "#cc80b8"
 
 p.dmagenta.g = "#402c40"
 p.dyellow.g  = "#4a403c"
