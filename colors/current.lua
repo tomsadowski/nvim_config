@@ -1,4 +1,4 @@
--- dddmoss
+-- dmoss
 
 require "treesitter"
 local c = require "color"
@@ -12,7 +12,7 @@ p.white.g    = "#bcbcc8"
 p.red.g      = "#ec7070"
 p.yellow.g   = "#c8ac80"
 p.green.g    = "#98c078"
-p.blue.g     = "#8888d0"
+p.blue.g     = "#8c8ce0"
 p.magenta.g  = "#cc88b8"
 
 p.dmagenta.g = "#402c40"
