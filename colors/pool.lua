@@ -49,7 +49,7 @@ c.apply {
 
   type       = p.green, 
   btype      = p.green, 
-  constant   = p.yellow, 
+  constant   = p.green, 
 
   literal    = p.magenta, 
   str        = p.magenta, 
