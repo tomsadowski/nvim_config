@@ -96,7 +96,7 @@
 
 
 ((identifier) @constant
- (#match? @constant "^[A-Z][A-Z0-9_]*$") (#set! priority 101))
+ (#match? @constant "^[A-Z][A-Z0-9_]*$") (#set! priority 102))
 
 
 (argument_list
@@ -127,7 +127,7 @@
   name: (identifier) @function)
 
 (attribute attribute: (identifier) @property)
-(type (identifier) @type (#set! priority 100))
+(type (identifier) @type (#set! priority 102))
 (call function: (attribute attribute: (identifier) @function.method) (#set! priority 100))
 
 
@@ -139,7 +139,7 @@
   "{" @punctuation.special
   "}" @punctuation.special) @embedded
 
-((identifier) @type (#match? @type "^[A-Z][A-Za-z0-9_]*$") (#set! priority 100))
+((identifier) @type (#match? @type "^[A-Z][A-Za-z0-9_]*$") (#set! priority 102))
 
 (dotted_name (identifier) @trunk (identifier))
 
@@ -171,18 +171,18 @@
 
 (subscript 
   value: (identifier)
-  subscript: (identifier) @param (#set! priority 105)
+  subscript: (identifier) @param (#set! priority 100)
 )
 
 (subscript 
-  value: (identifier) @variable (#set! priority 105)
+  value: (identifier) @variable (#set! priority 100)
 )
 
 subscript: (unary_operator
   argument: ([
      (integer)
      (float)
-  ]) @number (#set! priority 105)
+  ]) @number (#set! priority 100)
 )
 
 ; this might not do anything
