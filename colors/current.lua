@@ -4,10 +4,10 @@ require "treesitter"
 local c = require "color"
 local p = vim.deepcopy(c.palette)
 
-p.black.g    = "#202022"
-p.dblue.g    = "#2a2c30"
-p.dgrey.g    = "#727680"
-p.white.g    = "#bcbcc8"
+p.black.g    = "#212122"
+p.dblue.g    = "#292a2c"
+p.dgrey.g    = "#72767c"
+p.white.g    = "#c0c0c8"
 
 p.red.g      = "#ec7070"
 p.yellow.g   = "#c8ac80"
