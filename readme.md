@@ -5,8 +5,5 @@
 
 ## Colorschemes
 
-### dmoss
-![dmoss](pics/dmoss.png)
-
 ### moss
 ![moss](pics/moss.png)

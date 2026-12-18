@@ -1,18 +1,19 @@
--- land
+-- dmoss
 
 require "treesitter"
 local c = require "color"
 local p = vim.deepcopy(c.palette)
 
-p.black.g    = "#202022"
-p.dblue.g    = "#2a2c32"
-p.dgrey.g    = "#727680"
-p.white.g    = "#bcbcc8"
+p.black.g    = "#202021"
+p.dblue.g    = "#292a2c"
+p.dgrey.g    = "#74767c"
+p.white.g    = "#c0c0c4"
 
-p.red.g      = "#cc6c68"
-p.yellow.g   = "#c0a798"
-p.green.g    = "#8aaa80"
-p.magenta.g  = "#b68cb0"
+p.red.g      = "#ec7070"
+p.yellow.g   = "#c8ac7c"
+p.green.g    = "#98c078"
+p.blue.g     = "#8c8ce0"
+p.magenta.g  = "#cc88b8"
 
 p.dmagenta.g = "#402c40"
 p.dyellow.g  = "#4a403c"
@@ -33,7 +34,7 @@ c.apply {
   normal     = p.white, 
   curlineno  = p.white, 
 
-  comment    = p.dgrey, 
+  comment    = p.blue, 
 
   path       = p.white, 
   trunk      = p.white,
@@ -48,7 +49,7 @@ c.apply {
 
   type       = p.green, 
   btype      = p.green, 
-  constant   = p.yellow, 
+  constant   = p.green, 
 
   literal    = p.magenta, 
   str        = p.magenta, 
