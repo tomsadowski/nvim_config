@@ -236,3 +236,5 @@ subscript: (unary_operator
       (string) @comment
     )
 )
+
+(generic_type (identifier) @type)

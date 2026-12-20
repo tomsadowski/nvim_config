@@ -5,5 +5,5 @@
 
 ## Colorschemes
 
-### moss
-![moss](pics/moss.png)
+### sadowski
+![sadowski](pics/sadowski.png)

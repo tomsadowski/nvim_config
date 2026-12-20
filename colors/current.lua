@@ -1,4 +1,4 @@
--- dmoss
+-- sadowski
 
 require "treesitter"
 local c = require "color"
@@ -9,14 +9,14 @@ p.dblue.g    = "#292a2c"
 p.dgrey.g    = "#74767c"
 p.white.g    = "#c0c0c4"
 
-p.red.g      = "#ec7070"
+p.red.g      = "#ec6c6c"
 p.yellow.g   = "#c8ac7c"
-p.green.g    = "#98c078"
-p.blue.g     = "#8c8ce0"
-p.magenta.g  = "#cc88b8"
+p.green.g    = "#94c078"
+p.blue.g     = "#8c8cdc"
+p.magenta.g  = "#d08cb4"
 
 p.dmagenta.g = "#402c40"
-p.dyellow.g  = "#4a403c"
+p.dyellow.g  = "#4a4430"
 
 c.apply {
   search     = p.dyellow, 
