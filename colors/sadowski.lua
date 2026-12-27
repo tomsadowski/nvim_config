@@ -12,7 +12,7 @@ p.white.g    = "#c0c0c4"
 p.red.g      = "#ec6c6c"
 p.yellow.g   = "#c8ac7c"
 p.green.g    = "#94c078"
-p.blue.g     = "#8c8cdc"
+p.blue.g     = "#8c8cd0"
 p.magenta.g  = "#d08cb4"
 
 p.dmagenta.g = "#402c40"
