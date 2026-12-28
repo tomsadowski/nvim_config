@@ -16,7 +16,7 @@ p.blue.g     = "#8880d0"
 p.magenta.g  = "#d07c90"
 
 p.dmagenta.g = "#38262c"
-p.dyellow.g  = "#403820"
+p.dyellow.g  = "#403826"
 
 c.apply {
   search     = p.dyellow, 
