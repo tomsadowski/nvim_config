@@ -9,13 +9,13 @@ p.dblue.g    = "#2a2a2a"
 p.dgrey.g    = "#767676"
 p.white.g    = "#c4c4c4"
 
-p.red.g      = "#ec5050"
-p.yellow.g   = "#cca058"
-p.green.g    = "#a0a850"
-p.blue.g     = "#8870d0"
-p.magenta.g  = "#c07084"
+p.red.g      = "#e05454"
+p.yellow.g   = "#cca060"
+p.green.g    = "#a0ac5c"
+p.blue.g     = "#8880d0"
+p.magenta.g  = "#d07c90"
 
-p.dmagenta.g = "#3c2830"
+p.dmagenta.g = "#38262c"
 p.dyellow.g  = "#403820"
 
 c.apply {
